@@ -1,3 +1,2 @@
-allowBuilds:
-  esbuild: true
-  sharp: true
+overrides:
+  "esbuild@<=0.24.2": "^0.28.2"
